@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#C5E4E7] text-white antialiased;
+    font-family: 'Josefin Sans', sans-serif;
+  }
+
+  h1 {
+    font-family: 'Alata', sans-serif;
+    @apply text-[#00474B];
+  }
+}
+
+@layer components {
+  .btn {
+    @apply w-full py-2 rounded-xl font-medium tracking-wide
+           text-white bg-[#26C2AE] shadow-md;
+  }
+
+  .btn-secondary {
+    @apply w-full py-2 rounded-xl font-medium tracking-wide text-white
+  }
+
+  .card {
+    @apply rounded-2xl p-6 shadow-lg
+    bg-[#00474B] text-white
+  }
+
+  .card-title {
+    @apply text-lg font-semibold mb-2 text-white
+  }
+
+  .card-text {
+    @apply text-sm text-white
+  }
+
+  .text-error {
+    color: #E17457;
+  }
+}
